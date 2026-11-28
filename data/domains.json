@@ -886,6 +886,9 @@
         "name": "Stalwart",
         "github": "stalwartlabs/mail-server",
         "dockerhub": "stalwartlabs/mail-server"
+      },
+      {
+        "name": "Unkernel"
       }
     ]
   },
@@ -1646,6 +1649,9 @@
       {
         "name": "llm.asm",
         "github": "alesha-pro/llm.asm"
+      },
+      {
+        "name": "DeepCrossAttention"
       }
     ]
   },
@@ -1843,6 +1849,11 @@
         "github": "mitmproxy/mitmproxy",
         "pypi": "mitmproxy",
         "so": "mitmproxy"
+      },
+      {
+        "name": "deslop",
+        "github": "deterministic-machines/deslop-please",
+        "cargo": "deslop-please"
       }
     ]
   },
