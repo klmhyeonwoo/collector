@@ -889,6 +889,11 @@
       },
       {
         "name": "Unkernel"
+      },
+      {
+        "name": "GitDesk",
+        "github": "flint63-code/gitdesk-windows",
+        "so": "git"
       }
     ]
   },
@@ -1652,6 +1657,10 @@
       },
       {
         "name": "DeepCrossAttention"
+      },
+      {
+        "name": "opengame",
+        "github": "nexu-io/opengame"
       }
     ]
   },
