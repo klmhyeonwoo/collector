@@ -268,6 +268,11 @@
       },
       {
         "name": "Intel One Mono"
+      },
+      {
+        "name": "DirectDraw Compatibility Wrapper",
+        "github": "raven8546/directdraw-compatibility-wrapper",
+        "so": "directdraw"
       }
     ]
   },
@@ -499,6 +504,16 @@
         "github": "kubb-project/kubb",
         "npm": "kubb",
         "so": "kubb"
+      },
+      {
+        "name": "Unity Game Modding Framework",
+        "github": "Delta-0126/unity-game-modding-framework",
+        "so": "unity3d-modding"
+      },
+      {
+        "name": "Unreal Engine Lua Modding Toolkit",
+        "github": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+        "so": "unreal-engine-modding"
       }
     ]
   },
@@ -894,6 +909,12 @@
         "name": "GitDesk",
         "github": "flint63-code/gitdesk-windows",
         "so": "git"
+      },
+      {
+        "name": "nvdriver",
+        "github": "QuixiAI/nvdriver",
+        "cargo": "nvdriver",
+        "so": "nvidia-driver"
       }
     ]
   },
@@ -2049,6 +2070,12 @@
       {
         "name": "C# 15",
         "so": "c#"
+      },
+      {
+        "name": "Luau Windows Runtime",
+        "github": "ghost075364/luau-windows-runtime",
+        "cargo": "luau-windows-runtime",
+        "so": "luau"
       }
     ]
   }
