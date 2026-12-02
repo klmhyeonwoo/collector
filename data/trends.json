@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T05:20:28.349Z",
+  "collectedAt": "2026-12-02T12:48:15.729Z",
   "sources": [
     "GitHub Stars",
     "npm weekly downloads",
@@ -11,7 +11,7 @@
   "domains": {
     "frontend": {
       "label": "프론트엔드",
-      "updatedAt": "2026-12-01T05:17:28.549Z",
+      "updatedAt": "2026-12-02T12:45:09.972Z",
       "rankings": [
         {
           "rank": 1,
@@ -25,7 +25,7 @@
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 1185018
+            "soQuestions": 1185020
           }
         },
         {
@@ -35,12 +35,12 @@
           "score": 71,
           "confidence": "high",
           "metrics": {
-            "githubStars": 252996,
-            "npmDownloads": 252317765,
+            "githubStars": 253040,
+            "npmDownloads": 257515717,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 473717
+            "soQuestions": 473718
           }
         },
         {
@@ -65,12 +65,12 @@
           "score": 58,
           "confidence": "high",
           "metrics": {
-            "githubStars": 111952,
-            "npmDownloads": 415439552,
+            "githubStars": 111973,
+            "npmDownloads": 423733324,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 234086
+            "soQuestions": 234087
           }
         },
         {
@@ -80,7 +80,7 @@
           "score": 51,
           "confidence": "low",
           "metrics": {
-            "githubStars": 129571,
+            "githubStars": 129756,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -95,7 +95,7 @@
           "score": 48,
           "confidence": "low",
           "metrics": {
-            "githubStars": 121243,
+            "githubStars": 121317,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -107,13 +107,13 @@
           "rank": 7,
           "rankChange": 0,
           "name": "Tauri",
-          "score": 43,
+          "score": 44,
           "confidence": "high",
           "metrics": {
-            "githubStars": 113342,
+            "githubStars": 113445,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 20884668,
+            "cargoDownloads": 21276182,
             "dockerPulls": null,
             "soQuestions": 468
           }
@@ -125,10 +125,10 @@
           "score": 39,
           "confidence": "high",
           "metrics": {
-            "githubStars": 23483,
+            "githubStars": 23493,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 28812396,
+            "cargoDownloads": 29171321,
             "dockerPulls": null,
             "soQuestions": 7
           }
@@ -140,8 +140,8 @@
           "score": 36,
           "confidence": "high",
           "metrics": {
-            "githubStars": 84238,
-            "npmDownloads": 268461666,
+            "githubStars": 84295,
+            "npmDownloads": 275756940,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -155,23 +155,23 @@
           "score": 31,
           "confidence": "high",
           "metrics": {
-            "githubStars": 143868,
-            "npmDownloads": 82768646,
+            "githubStars": 143915,
+            "npmDownloads": 83174296,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 41489
+            "soQuestions": 41490
           }
         },
         {
           "rank": 11,
           "rankChange": 0,
           "name": "Tailwind CSS",
-          "score": 31,
+          "score": 30,
           "confidence": "high",
           "metrics": {
-            "githubStars": 99016,
-            "npmDownloads": 172506017,
+            "githubStars": 99084,
+            "npmDownloads": 175744813,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -185,12 +185,12 @@
           "score": 23,
           "confidence": "high",
           "metrics": {
-            "githubStars": 101637,
-            "npmDownloads": 8142923,
+            "githubStars": 101695,
+            "npmDownloads": 8361527,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 306367
+            "soQuestions": 306368
           }
         },
         {
@@ -200,8 +200,8 @@
           "score": 17,
           "confidence": "high",
           "metrics": {
-            "githubStars": 59090,
-            "npmDownloads": 88350372,
+            "githubStars": 59129,
+            "npmDownloads": 90077836,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -215,8 +215,8 @@
           "score": 15,
           "confidence": "high",
           "metrics": {
-            "githubStars": 90052,
-            "npmDownloads": 9755622,
+            "githubStars": 90131,
+            "npmDownloads": 9937458,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -230,8 +230,8 @@
           "score": 15,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 64361,
-            "npmDownloads": 12040704,
+            "githubStars": 64413,
+            "npmDownloads": 12285370,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -245,8 +245,8 @@
           "score": 15,
           "confidence": "high",
           "metrics": {
-            "githubStars": 50732,
-            "npmDownloads": 83652736,
+            "githubStars": 50775,
+            "npmDownloads": 85964535,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -260,12 +260,12 @@
           "score": 13,
           "confidence": "high",
           "metrics": {
-            "githubStars": 55190,
-            "npmDownloads": 25538645,
+            "githubStars": 55251,
+            "npmDownloads": 26111119,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 107900
+            "soQuestions": 107901
           }
         },
         {
@@ -275,7 +275,7 @@
           "score": 13,
           "confidence": "low",
           "metrics": {
-            "githubStars": 34056,
+            "githubStars": 34058,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -290,8 +290,8 @@
           "score": 10,
           "confidence": "high",
           "metrics": {
-            "githubStars": 61147,
-            "npmDownloads": 3440927,
+            "githubStars": 61174,
+            "npmDownloads": 3575155,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -305,8 +305,8 @@
           "score": 9,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 37039,
-            "npmDownloads": 12231029,
+            "githubStars": 37066,
+            "npmDownloads": 12681508,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -320,8 +320,8 @@
           "score": 8,
           "confidence": "high",
           "metrics": {
-            "githubStars": 49665,
-            "npmDownloads": 517619,
+            "githubStars": 49667,
+            "npmDownloads": 578982,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -335,10 +335,10 @@
           "score": 6,
           "confidence": "high",
           "metrics": {
-            "githubStars": 38706,
+            "githubStars": 38729,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 41930,
+            "cargoDownloads": 42731,
             "dockerPulls": null,
             "soQuestions": 297
           }
@@ -350,8 +350,8 @@
           "score": 6,
           "confidence": "high",
           "metrics": {
-            "githubStars": 34050,
-            "npmDownloads": 8793538,
+            "githubStars": 34091,
+            "npmDownloads": 8926582,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -365,8 +365,8 @@
           "score": 5,
           "confidence": "high",
           "metrics": {
-            "githubStars": 33522,
-            "npmDownloads": 807182,
+            "githubStars": 33549,
+            "npmDownloads": 790370,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -380,8 +380,8 @@
           "score": 4,
           "confidence": "high",
           "metrics": {
-            "githubStars": 22071,
-            "npmDownloads": 75213,
+            "githubStars": 22073,
+            "npmDownloads": 72040,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -395,7 +395,7 @@
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 10256,
+            "githubStars": 10489,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -410,8 +410,8 @@
           "score": 4,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 18816,
-            "npmDownloads": 16,
+            "githubStars": 18819,
+            "npmDownloads": 17,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -425,7 +425,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7618,
+            "githubStars": 7622,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -440,7 +440,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 6555,
+            "githubStars": 6584,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -455,7 +455,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7551,
+            "githubStars": 7572,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -470,8 +470,8 @@
           "score": 3,
           "confidence": "high",
           "metrics": {
-            "githubStars": 1808,
-            "npmDownloads": 23898739,
+            "githubStars": 1812,
+            "npmDownloads": 24641032,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -500,8 +500,8 @@
           "score": 2,
           "confidence": "high",
           "metrics": {
-            "githubStars": 13838,
-            "npmDownloads": 280600,
+            "githubStars": 13840,
+            "npmDownloads": 273872,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -531,7 +531,7 @@
           "confidence": "medium",
           "metrics": {
             "githubStars": 1410,
-            "npmDownloads": 5,
+            "npmDownloads": 9,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -545,8 +545,8 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 4152,
-            "npmDownloads": 1508074,
+            "githubStars": 4159,
+            "npmDownloads": 1531826,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -560,7 +560,7 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 2527,
+            "githubStars": 2529,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -575,7 +575,7 @@
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 3111,
+            "githubStars": 3166,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -590,8 +590,8 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 2199,
-            "npmDownloads": 42,
+            "githubStars": 2242,
+            "npmDownloads": 65,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -605,7 +605,7 @@
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2300,
+            "githubStars": 2312,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -621,7 +621,7 @@
           "confidence": "medium",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 5323813,
+            "npmDownloads": 5480275,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -635,8 +635,8 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 1659,
-            "npmDownloads": 74,
+            "githubStars": 1663,
+            "npmDownloads": 84,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -651,7 +651,7 @@
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 6123,
+            "npmDownloads": 5884,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -681,7 +681,7 @@
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 2,
+            "npmDownloads": 6,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -740,7 +740,7 @@
           "score": 0,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1046,
+            "githubStars": 1053,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -825,12 +825,12 @@
         },
         {
           "rank": 55,
-          "rankChange": null,
+          "rankChange": 0,
           "name": "DirectDraw Compatibility Wrapper",
           "score": 0,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 925,
+            "githubStars": null,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -842,7 +842,7 @@
     },
     "backend": {
       "label": "백엔드",
-      "updatedAt": "2026-12-01T05:17:52.798Z",
+      "updatedAt": "2026-12-02T12:45:35.451Z",
       "rankings": [
         {
           "rank": 1,
@@ -851,12 +851,12 @@
           "score": 100,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 124095,
+            "githubStars": 124172,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 469537
+            "soQuestions": 469536
           }
         },
         {
@@ -866,9 +866,9 @@
           "score": 70,
           "confidence": "high",
           "metrics": {
-            "githubStars": 105130,
+            "githubStars": 105178,
             "npmDownloads": null,
-            "pypiDownloads": 125095759,
+            "pypiDownloads": 125155532,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 7299
@@ -881,8 +881,8 @@
           "score": 62,
           "confidence": "high",
           "metrics": {
-            "githubStars": 69745,
-            "npmDownloads": 194586558,
+            "githubStars": 69798,
+            "npmDownloads": 198912592,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -896,7 +896,7 @@
           "score": 57,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 59126,
+            "githubStars": 59174,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -911,7 +911,7 @@
           "score": 54,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 109068,
+            "githubStars": 109105,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -926,7 +926,7 @@
           "score": 53,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 81930,
+            "githubStars": 81961,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -941,11 +941,11 @@
           "score": 52,
           "confidence": "high",
           "metrics": {
-            "githubStars": 21573,
+            "githubStars": 21574,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 1517298039,
+            "dockerPulls": 1517876715,
             "soQuestions": 189973
           }
         },
@@ -956,9 +956,9 @@
           "score": 49,
           "confidence": "high",
           "metrics": {
-            "githubStars": 91850,
+            "githubStars": 91888,
             "npmDownloads": null,
-            "pypiDownloads": 11706318,
+            "pypiDownloads": 11786938,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 311128
@@ -971,7 +971,7 @@
           "score": 48,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 97115,
+            "githubStars": 97176,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -986,7 +986,7 @@
           "score": 44,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 89638,
+            "githubStars": 89654,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1001,10 +1001,10 @@
           "score": 44,
           "confidence": "high",
           "metrics": {
-            "githubStars": 28065,
+            "githubStars": 28101,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 182164483,
+            "cargoDownloads": 185248013,
             "dockerPulls": null,
             "soQuestions": 205
           }
@@ -1016,9 +1016,9 @@
           "score": 37,
           "confidence": "high",
           "metrics": {
-            "githubStars": 75334,
+            "githubStars": 75392,
             "npmDownloads": null,
-            "pypiDownloads": 34731235,
+            "pypiDownloads": 34694929,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 54971
@@ -1031,8 +1031,8 @@
           "score": 30,
           "confidence": "high",
           "metrics": {
-            "githubStars": 77213,
-            "npmDownloads": 23361842,
+            "githubStars": 77261,
+            "npmDownloads": 23776860,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1046,8 +1046,8 @@
           "score": 30,
           "confidence": "high",
           "metrics": {
-            "githubStars": 33182,
-            "npmDownloads": 106015460,
+            "githubStars": 33231,
+            "npmDownloads": 110515101,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1061,10 +1061,10 @@
           "score": 18,
           "confidence": "high",
           "metrics": {
-            "githubStars": 40608,
+            "githubStars": 40650,
             "npmDownloads": null,
-            "pypiDownloads": 19083523,
-            "cargoDownloads": 4176891,
+            "pypiDownloads": 19064926,
+            "cargoDownloads": 4201322,
             "dockerPulls": null,
             "soQuestions": 60
           }
@@ -1076,8 +1076,8 @@
           "score": 16,
           "confidence": "high",
           "metrics": {
-            "githubStars": 37479,
-            "npmDownloads": 22469688,
+            "githubStars": 37492,
+            "npmDownloads": 23035167,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1091,8 +1091,8 @@
           "score": 15,
           "confidence": "high",
           "metrics": {
-            "githubStars": 40927,
-            "npmDownloads": 7654036,
+            "githubStars": 40970,
+            "npmDownloads": 7987466,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1106,10 +1106,10 @@
           "score": 11,
           "confidence": "high",
           "metrics": {
-            "githubStars": 25011,
+            "githubStars": 25025,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 14033252,
+            "cargoDownloads": 14167508,
             "dockerPulls": null,
             "soQuestions": 531
           }
@@ -1121,10 +1121,10 @@
           "score": 10,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 23786,
-            "npmDownloads": 77,
-            "pypiDownloads": 56,
-            "cargoDownloads": 1074609,
+            "githubStars": 23807,
+            "npmDownloads": 88,
+            "pypiDownloads": 32,
+            "cargoDownloads": 1150120,
             "dockerPulls": null,
             "soQuestions": null
           }
@@ -1136,8 +1136,8 @@
           "score": 9,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 19441,
-            "npmDownloads": 2069218,
+            "githubStars": 19458,
+            "npmDownloads": 2108198,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1151,7 +1151,7 @@
           "score": 9,
           "confidence": "low",
           "metrics": {
-            "githubStars": 11629,
+            "githubStars": 11720,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1166,11 +1166,11 @@
           "score": 8,
           "confidence": "high",
           "metrics": {
-            "githubStars": 24800,
+            "githubStars": 24840,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 11318150,
+            "dockerPulls": 11647012,
             "soQuestions": 278
           }
         },
@@ -1181,8 +1181,8 @@
           "score": 8,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 8445,
-            "npmDownloads": 17494750,
+            "githubStars": 8446,
+            "npmDownloads": 18072433,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1196,10 +1196,10 @@
           "score": 7,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 13150,
+            "githubStars": 13160,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 2847013,
+            "cargoDownloads": 2894563,
             "dockerPulls": null,
             "soQuestions": null
           }
@@ -1211,7 +1211,7 @@
           "score": 6,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7377,
+            "githubStars": 7476,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1226,11 +1226,11 @@
           "score": 5,
           "confidence": "high",
           "metrics": {
-            "githubStars": 14983,
+            "githubStars": 14984,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 2168948,
+            "dockerPulls": 2171337,
             "soQuestions": 1344
           }
         },
@@ -1256,7 +1256,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 3174,
+            "githubStars": 3207,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1271,8 +1271,8 @@
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 5609,
-            "npmDownloads": 7,
+            "githubStars": 5612,
+            "npmDownloads": 17,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1296,12 +1296,12 @@
         },
         {
           "rank": 31,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "AngleSharp",
           "score": 2,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 5550,
+            "githubStars": 5549,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1311,12 +1311,12 @@
         },
         {
           "rank": 32,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "USD BRep",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2152,
+            "githubStars": 2160,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1326,12 +1326,12 @@
         },
         {
           "rank": 33,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "BRUTAL",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2581,
+            "githubStars": 2587,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1341,13 +1341,13 @@
         },
         {
           "rank": 34,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "Orval",
           "score": 2,
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 4061267,
+            "npmDownloads": 4219053,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1356,12 +1356,12 @@
         },
         {
           "rank": 35,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "Dav1d",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 835,
+            "githubStars": 836,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1371,14 +1371,14 @@
         },
         {
           "rank": 36,
-          "rankChange": -5,
+          "rankChange": 0,
           "name": "mimic",
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 3028,
+            "githubStars": 3032,
             "npmDownloads": null,
-            "pypiDownloads": 113,
+            "pypiDownloads": 103,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -1391,7 +1391,7 @@
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1793,
+            "githubStars": 1795,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1406,7 +1406,7 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 1966,
+            "githubStars": 2200,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1421,8 +1421,8 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 1864,
-            "npmDownloads": 157623,
+            "githubStars": 1866,
+            "npmDownloads": 150553,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -1431,37 +1431,7 @@
         },
         {
           "rank": 40,
-          "rankChange": null,
-          "name": "Unity Game Modding Framework",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 936,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 41,
-          "rankChange": null,
-          "name": "Unreal Engine Lua Modding Toolkit",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 931,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 42,
-          "rankChange": -2,
+          "rankChange": 2,
           "name": "ConnectRPC",
           "score": 0,
           "confidence": "low",
@@ -1475,8 +1445,8 @@
           }
         },
         {
-          "rank": 43,
-          "rankChange": -2,
+          "rank": 41,
+          "rankChange": 2,
           "name": "Wormhole4j",
           "score": 0,
           "confidence": "low",
@@ -1490,8 +1460,8 @@
           }
         },
         {
-          "rank": 44,
-          "rankChange": -2,
+          "rank": 42,
+          "rankChange": 2,
           "name": "PgDog",
           "score": 0,
           "confidence": "low",
@@ -1505,8 +1475,8 @@
           }
         },
         {
-          "rank": 45,
-          "rankChange": -2,
+          "rank": 43,
+          "rankChange": 2,
           "name": "Topcoat",
           "score": 0,
           "confidence": "low",
@@ -1514,15 +1484,45 @@
             "githubStars": null,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 131475,
+            "cargoDownloads": 135231,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 44,
+          "rankChange": 2,
+          "name": "Polly",
+          "score": 0,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": null,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 45,
+          "rankChange": -5,
+          "name": "Unity Game Modding Framework",
+          "score": 0,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": null,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
           "rank": 46,
-          "rankChange": -2,
-          "name": "Polly",
+          "rankChange": -5,
+          "name": "Unreal Engine Lua Modding Toolkit",
           "score": 0,
           "confidence": "low",
           "metrics": {
@@ -1538,136 +1538,16 @@
     },
     "devops": {
       "label": "데브옵스",
-      "updatedAt": "2026-12-01T05:18:33.275Z",
+      "updatedAt": "2026-12-02T12:46:17.677Z",
       "rankings": [
         {
           "rank": 1,
-          "rankChange": 0,
-          "name": "Jujutsu",
-          "score": 55,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 32705,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": 35295,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 2,
-          "rankChange": 0,
-          "name": "Renovate",
-          "score": 53,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 23348,
-            "npmDownloads": 623911,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 3,
-          "rankChange": 0,
-          "name": "Kubernetes",
-          "score": 52,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 129424,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 57700
-          }
-        },
-        {
-          "rank": 4,
-          "rankChange": 0,
-          "name": "Grafana",
-          "score": 51,
-          "confidence": "high",
-          "metrics": {
-            "githubStars": 78360,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": 5409631840,
-            "soQuestions": 5841
-          }
-        },
-        {
-          "rank": 5,
-          "rankChange": 1,
-          "name": "n8n",
-          "score": 47,
-          "confidence": "high",
-          "metrics": {
-            "githubStars": 212652,
-            "npmDownloads": 119733,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 76
-          }
-        },
-        {
-          "rank": 6,
-          "rankChange": -1,
-          "name": "Docker",
-          "score": 46,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 39134,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 138902
-          }
-        },
-        {
-          "rank": 7,
-          "rankChange": 0,
-          "name": "Zed",
-          "score": 45,
+          "rankChange": 8,
+          "name": "GitDesk",
+          "score": 100,
           "confidence": "low",
           "metrics": {
-            "githubStars": 96084,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 8,
-          "rankChange": 8,
-          "name": "Sentry",
-          "score": 44,
-          "confidence": "high",
-          "metrics": {
-            "githubStars": 45907,
-            "npmDownloads": null,
-            "pypiDownloads": 33871435,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 1549
-          }
-        },
-        {
-          "rank": 9,
-          "rankChange": -1,
-          "name": "GitDesk",
-          "score": 39,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 1901,
+            "githubStars": null,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1676,8 +1556,128 @@
           }
         },
         {
-          "rank": 10,
+          "rank": 2,
           "rankChange": -1,
+          "name": "Jujutsu",
+          "score": 55,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 32717,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": 36025,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 3,
+          "rankChange": -1,
+          "name": "Renovate",
+          "score": 53,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 23369,
+            "npmDownloads": 639292,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 4,
+          "rankChange": -1,
+          "name": "Kubernetes",
+          "score": 52,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 129504,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 57700
+          }
+        },
+        {
+          "rank": 5,
+          "rankChange": -1,
+          "name": "Grafana",
+          "score": 51,
+          "confidence": "high",
+          "metrics": {
+            "githubStars": 78407,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": 5411315657,
+            "soQuestions": 5841
+          }
+        },
+        {
+          "rank": 6,
+          "rankChange": -1,
+          "name": "n8n",
+          "score": 47,
+          "confidence": "high",
+          "metrics": {
+            "githubStars": 212832,
+            "npmDownloads": 120120,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 76
+          }
+        },
+        {
+          "rank": 7,
+          "rankChange": -1,
+          "name": "Docker",
+          "score": 46,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 39210,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 138902
+          }
+        },
+        {
+          "rank": 8,
+          "rankChange": -1,
+          "name": "Zed",
+          "score": 45,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 96196,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 9,
+          "rankChange": -1,
+          "name": "Sentry",
+          "score": 44,
+          "confidence": "high",
+          "metrics": {
+            "githubStars": 45917,
+            "npmDownloads": null,
+            "pypiDownloads": 33919904,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 1549
+          }
+        },
+        {
+          "rank": 10,
+          "rankChange": 0,
           "name": "Gubernator",
           "score": 38,
           "confidence": "low",
@@ -1692,7 +1692,7 @@
         },
         {
           "rank": 11,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Origin",
           "score": 38,
           "confidence": "low",
@@ -1707,42 +1707,42 @@
         },
         {
           "rank": 12,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Loki",
           "score": 37,
           "confidence": "high",
           "metrics": {
-            "githubStars": 29306,
+            "githubStars": 29321,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 4834992083,
+            "dockerPulls": 4835933696,
             "soQuestions": 643
           }
         },
         {
           "rank": 13,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Prometheus",
           "score": 27,
           "confidence": "high",
           "metrics": {
-            "githubStars": 68058,
+            "githubStars": 68103,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 2056848286,
+            "dockerPulls": 2057800327,
             "soQuestions": 6965
           }
         },
         {
           "rank": 14,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Craft Anything",
           "score": 22,
           "confidence": "low",
           "metrics": {
-            "githubStars": 46471,
+            "githubStars": 47240,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1752,12 +1752,12 @@
         },
         {
           "rank": 15,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Terraform",
           "score": 20,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 50420,
+            "githubStars": 50456,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1767,12 +1767,12 @@
         },
         {
           "rank": 16,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Homebrew",
           "score": 17,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 50488,
+            "githubStars": 50507,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1787,12 +1787,12 @@
           "score": 13,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 4461,
+            "githubStars": 4558,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 47429
+            "soQuestions": 47428
           }
         },
         {
@@ -1802,7 +1802,7 @@
           "score": 13,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 38146,
+            "githubStars": 38181,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1817,7 +1817,7 @@
           "score": 12,
           "confidence": "low",
           "metrics": {
-            "githubStars": 24726,
+            "githubStars": 24736,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1832,7 +1832,7 @@
           "score": 12,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 38546,
+            "githubStars": 38552,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1862,11 +1862,11 @@
           "score": 11,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 5903,
+            "githubStars": 5902,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 1057987016,
+            "dockerPulls": 1057988261,
             "soQuestions": null
           }
         },
@@ -1877,7 +1877,7 @@
           "score": 10,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 30534,
+            "githubStars": 30553,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1892,7 +1892,7 @@
           "score": 7,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 25962,
+            "githubStars": 25974,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1922,11 +1922,11 @@
           "score": 6,
           "confidence": "high",
           "metrics": {
-            "githubStars": 32772,
+            "githubStars": 32778,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 1439200,
+            "dockerPulls": 1447686,
             "soQuestions": 9
           }
         },
@@ -1937,12 +1937,12 @@
           "score": 5,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 6433,
+            "githubStars": 6435,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 11210
+            "soQuestions": 11211
           }
         },
         {
@@ -1952,7 +1952,7 @@
           "score": 5,
           "confidence": "low",
           "metrics": {
-            "githubStars": 11617,
+            "githubStars": 11623,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1967,7 +1967,7 @@
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7824,
+            "githubStars": 7827,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -1997,7 +1997,7 @@
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 9110,
+            "githubStars": 9169,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2007,27 +2007,42 @@
         },
         {
           "rank": 32,
-          "rankChange": 0,
-          "name": "Kiri",
+          "rankChange": 6,
+          "name": "Floorplan",
           "score": 4,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 14809,
+            "githubStars": 7464,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 85,
+            "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
           "rank": 33,
-          "rankChange": 0,
+          "rankChange": -1,
+          "name": "Kiri",
+          "score": 4,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 15369,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": 87,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 34,
+          "rankChange": -1,
           "name": "xcl",
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 8941,
+            "githubStars": 8989,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2036,28 +2051,28 @@
           }
         },
         {
-          "rank": 34,
-          "rankChange": 0,
+          "rank": 35,
+          "rankChange": -1,
           "name": "Stalwart",
           "score": 4,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 16651,
+            "githubStars": 16703,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 430526,
+            "dockerPulls": 431146,
             "soQuestions": null
           }
         },
         {
-          "rank": 35,
-          "rankChange": 0,
+          "rank": 36,
+          "rankChange": -1,
           "name": "Flux",
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 8567,
+            "githubStars": 8570,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2066,8 +2081,8 @@
           }
         },
         {
-          "rank": 36,
-          "rankChange": 0,
+          "rank": 37,
+          "rankChange": -1,
           "name": "Diátaxis",
           "score": 3,
           "confidence": "low",
@@ -2081,28 +2096,13 @@
           }
         },
         {
-          "rank": 37,
-          "rankChange": 0,
+          "rank": 38,
+          "rankChange": -1,
           "name": "Zero-Breach-Toolkit",
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 5393,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 38,
-          "rankChange": 0,
-          "name": "Floorplan",
-          "score": 3,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 7375,
+            "githubStars": 5402,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2117,7 +2117,7 @@
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 5174,
+            "githubStars": 5176,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2142,42 +2142,57 @@
         },
         {
           "rank": 41,
-          "rankChange": 1,
-          "name": "NVIDIA macOS Metal Driver",
+          "rankChange": 21,
+          "name": "πFS",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4588,
+            "githubStars": null,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": null
+            "soQuestions": 2905
           }
         },
         {
           "rank": 42,
-          "rankChange": 2,
-          "name": "fast-anything",
+          "rankChange": -1,
+          "name": "NVIDIA macOS Metal Driver",
           "score": 2,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 5155,
+            "githubStars": 4604,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 416,
+            "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
           "rank": 43,
-          "rankChange": 2,
+          "rankChange": -1,
+          "name": "fast-anything",
+          "score": 2,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 5424,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": 497,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 44,
+          "rankChange": -1,
           "name": "XNU Linux",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4877,
+            "githubStars": 4977,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2186,28 +2201,13 @@
           }
         },
         {
-          "rank": 44,
-          "rankChange": 2,
-          "name": "Wine",
-          "score": 1,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 4311,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 610
-          }
-        },
-        {
           "rank": 45,
-          "rankChange": 2,
-          "name": "codex-console",
-          "score": 1,
+          "rankChange": 12,
+          "name": "nvdriver",
+          "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2207,
+            "githubStars": 4958,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2217,12 +2217,42 @@
         },
         {
           "rank": 46,
-          "rankChange": 2,
+          "rankChange": -2,
+          "name": "Wine",
+          "score": 1,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 4312,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 610
+          }
+        },
+        {
+          "rank": 47,
+          "rankChange": -2,
+          "name": "codex-console",
+          "score": 1,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 2208,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 48,
+          "rankChange": -2,
           "name": "CC-Gateway",
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 3096,
+            "githubStars": 3098,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2231,8 +2261,8 @@
           }
         },
         {
-          "rank": 47,
-          "rankChange": 2,
+          "rank": 49,
+          "rankChange": -2,
           "name": "eBPF",
           "score": 1,
           "confidence": "low",
@@ -2246,43 +2276,13 @@
           }
         },
         {
-          "rank": 48,
-          "rankChange": 2,
+          "rank": 50,
+          "rankChange": -2,
           "name": "ZSvirt",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2168,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 49,
-          "rankChange": 2,
-          "name": "deploy-vercel",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 2378,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 50,
-          "rankChange": 2,
-          "name": "x64dbg-MCP Server",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 2928,
+            "githubStars": 2178,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2292,12 +2292,12 @@
         },
         {
           "rank": 51,
-          "rankChange": 2,
-          "name": "florilegium",
+          "rankChange": -2,
+          "name": "deploy-vercel",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1707,
+            "githubStars": 2383,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2307,12 +2307,12 @@
         },
         {
           "rank": 52,
-          "rankChange": 2,
-          "name": "hop",
+          "rankChange": -2,
+          "name": "x64dbg-MCP Server",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2114,
+            "githubStars": 2937,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2322,14 +2322,14 @@
         },
         {
           "rank": 53,
-          "rankChange": -10,
-          "name": "gputaskman",
+          "rankChange": -2,
+          "name": "florilegium",
           "score": 1,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 3955,
+            "githubStars": 1711,
             "npmDownloads": null,
-            "pypiDownloads": 965,
+            "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -2337,12 +2337,12 @@
         },
         {
           "rank": 54,
-          "rankChange": 1,
-          "name": "satmux",
+          "rankChange": -2,
+          "name": "hop",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1179,
+            "githubStars": 2149,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2352,14 +2352,14 @@
         },
         {
           "rank": 55,
-          "rankChange": 1,
-          "name": "xbox-emulator",
+          "rankChange": -2,
+          "name": "gputaskman",
           "score": 1,
-          "confidence": "low",
+          "confidence": "medium",
           "metrics": {
-            "githubStars": 1841,
+            "githubStars": 3980,
             "npmDownloads": null,
-            "pypiDownloads": null,
+            "pypiDownloads": 1110,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -2367,12 +2367,12 @@
         },
         {
           "rank": 56,
-          "rankChange": 1,
-          "name": "Xbox2Windows",
+          "rankChange": -2,
+          "name": "satmux",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2086,
+            "githubStars": 1367,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2382,12 +2382,12 @@
         },
         {
           "rank": 57,
-          "rankChange": null,
-          "name": "nvdriver",
+          "rankChange": -2,
+          "name": "xbox-emulator",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2137,
+            "githubStars": 1842,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2397,7 +2397,22 @@
         },
         {
           "rank": 58,
-          "rankChange": 0,
+          "rankChange": -2,
+          "name": "Xbox2Windows",
+          "score": 1,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 2090,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 59,
+          "rankChange": -1,
           "name": "Codeberg",
           "score": 0,
           "confidence": "low",
@@ -2411,8 +2426,8 @@
           }
         },
         {
-          "rank": 59,
-          "rankChange": 0,
+          "rank": 60,
+          "rankChange": -1,
           "name": "Smol machines",
           "score": 0,
           "confidence": "low",
@@ -2426,8 +2441,8 @@
           }
         },
         {
-          "rank": 60,
-          "rankChange": 0,
+          "rank": 61,
+          "rankChange": -1,
           "name": "scbake",
           "score": 0,
           "confidence": "low",
@@ -2441,8 +2456,8 @@
           }
         },
         {
-          "rank": 61,
-          "rankChange": 0,
+          "rank": 62,
+          "rankChange": -1,
           "name": "Forgejo",
           "score": 0,
           "confidence": "medium",
@@ -2456,23 +2471,8 @@
           }
         },
         {
-          "rank": 62,
-          "rankChange": -21,
-          "name": "πFS",
-          "score": 0,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": null,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 280
-          }
-        },
-        {
           "rank": 63,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "AWS Blocks",
           "score": 0,
           "confidence": "low",
@@ -2487,7 +2487,7 @@
         },
         {
           "rank": 64,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "GoAccess",
           "score": 0,
           "confidence": "high",
@@ -2496,13 +2496,13 @@
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 6300507,
+            "dockerPulls": 6307448,
             "soQuestions": 52
           }
         },
         {
           "rank": 65,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Cloudflare Drop",
           "score": 0,
           "confidence": "low",
@@ -2517,7 +2517,7 @@
         },
         {
           "rank": 66,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Railway",
           "score": 0,
           "confidence": "low",
@@ -2532,7 +2532,7 @@
         },
         {
           "rank": 67,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "OrinIDE",
           "score": 0,
           "confidence": "low",
@@ -2547,7 +2547,7 @@
         },
         {
           "rank": 68,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "SOCI",
           "score": 0,
           "confidence": "medium",
@@ -2562,7 +2562,7 @@
         },
         {
           "rank": 69,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "pwru",
           "score": 0,
           "confidence": "low",
@@ -2577,13 +2577,13 @@
         },
         {
           "rank": 70,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "npmx",
           "score": 0,
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 16,
+            "npmDownloads": 23,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -2592,7 +2592,7 @@
         },
         {
           "rank": 71,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "ratatop",
           "score": 0,
           "confidence": "low",
@@ -2607,7 +2607,7 @@
         },
         {
           "rank": 72,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Cloudflare OS",
           "score": 0,
           "confidence": "low",
@@ -2622,7 +2622,7 @@
         },
         {
           "rank": 73,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Docker Sandboxes",
           "score": 0,
           "confidence": "low",
@@ -2637,7 +2637,7 @@
         },
         {
           "rank": 74,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Tailcat",
           "score": 0,
           "confidence": "low",
@@ -2652,7 +2652,7 @@
         },
         {
           "rank": 75,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "M4 Mac Mini Linux GPU Driver",
           "score": 0,
           "confidence": "low",
@@ -2667,7 +2667,7 @@
         },
         {
           "rank": 76,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "apk-reverse",
           "score": 0,
           "confidence": "low",
@@ -2682,7 +2682,7 @@
         },
         {
           "rank": 77,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "NixOS",
           "score": 0,
           "confidence": "low",
@@ -2697,7 +2697,7 @@
         },
         {
           "rank": 78,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Whiteboard IDE",
           "score": 0,
           "confidence": "low",
@@ -2712,12 +2712,12 @@
         },
         {
           "rank": 79,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Git AI",
           "score": 0,
           "confidence": "low",
           "metrics": {
-            "githubStars": 930,
+            "githubStars": 933,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2727,7 +2727,7 @@
         },
         {
           "rank": 80,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Ghostty",
           "score": 0,
           "confidence": "low",
@@ -2742,7 +2742,7 @@
         },
         {
           "rank": 81,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "ChangelogBot",
           "score": 0,
           "confidence": "low",
@@ -2757,7 +2757,7 @@
         },
         {
           "rank": 82,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "A2A CLI",
           "score": 0,
           "confidence": "low",
@@ -2772,7 +2772,7 @@
         },
         {
           "rank": 83,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "LiveReview",
           "score": 0,
           "confidence": "low",
@@ -2787,7 +2787,7 @@
         },
         {
           "rank": 84,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "AWS emulator",
           "score": 0,
           "confidence": "low",
@@ -2802,7 +2802,7 @@
         },
         {
           "rank": 85,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Frostbite",
           "score": 0,
           "confidence": "low",
@@ -2817,7 +2817,7 @@
         },
         {
           "rank": 86,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Unkernel",
           "score": 0,
           "confidence": "low",
@@ -2834,7 +2834,7 @@
     },
     "mobile": {
       "label": "모바일",
-      "updatedAt": "2026-12-01T05:18:41.307Z",
+      "updatedAt": "2026-12-02T12:46:26.177Z",
       "rankings": [
         {
           "rank": 1,
@@ -2843,12 +2843,12 @@
           "score": 82,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 181506,
+            "githubStars": 181551,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 178574
+            "soQuestions": 178575
           }
         },
         {
@@ -2858,8 +2858,8 @@
           "score": 73,
           "confidence": "high",
           "metrics": {
-            "githubStars": 127032,
-            "npmDownloads": 20865109,
+            "githubStars": 127035,
+            "npmDownloads": 21323477,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -2873,7 +2873,7 @@
           "score": 62,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 70645,
+            "githubStars": 70654,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2888,8 +2888,8 @@
           "score": 41,
           "confidence": "high",
           "metrics": {
-            "githubStars": 53892,
-            "npmDownloads": 16403886,
+            "githubStars": 53940,
+            "npmDownloads": 16897616,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -2903,7 +2903,7 @@
           "score": 30,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 53741,
+            "githubStars": 53745,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2918,8 +2918,8 @@
           "score": 17,
           "confidence": "high",
           "metrics": {
-            "githubStars": 17180,
-            "npmDownloads": 7886859,
+            "githubStars": 17193,
+            "npmDownloads": 8142732,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -2933,7 +2933,7 @@
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7867,
+            "githubStars": 7869,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2948,7 +2948,7 @@
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 6155,
+            "githubStars": 6157,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2958,27 +2958,12 @@
         },
         {
           "rank": 9,
-          "rankChange": 0,
-          "name": "Riverpod",
-          "score": 2,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 7432,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 1477
-          }
-        },
-        {
-          "rank": 10,
-          "rankChange": 0,
-          "name": "Muse Gadget SDK",
-          "score": 2,
+          "rankChange": 2,
+          "name": "Reloc",
+          "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2935,
+            "githubStars": 4589,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -2987,13 +2972,28 @@
           }
         },
         {
+          "rank": 10,
+          "rankChange": -1,
+          "name": "Riverpod",
+          "score": 2,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 7434,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 1477
+          }
+        },
+        {
           "rank": 11,
-          "rankChange": 0,
-          "name": "Reloc",
+          "rankChange": -1,
+          "name": "Muse Gadget SDK",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4248,
+            "githubStars": 2953,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3008,7 +3008,7 @@
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 3790,
+            "githubStars": 3804,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3053,7 +3053,7 @@
           "score": 0,
           "confidence": "low",
           "metrics": {
-            "githubStars": 656,
+            "githubStars": 664,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3065,7 +3065,7 @@
     },
     "ai": {
       "label": "AI / ML",
-      "updatedAt": "2026-12-01T05:19:51.897Z",
+      "updatedAt": "2026-12-02T12:47:39.087Z",
       "rankings": [
         {
           "rank": 1,
@@ -3074,9 +3074,9 @@
           "score": 55,
           "confidence": "high",
           "metrics": {
-            "githubStars": 201893,
+            "githubStars": 201968,
             "npmDownloads": null,
-            "pypiDownloads": 2291419,
+            "pypiDownloads": 2224944,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 82072
@@ -3084,28 +3084,28 @@
         },
         {
           "rank": 2,
-          "rankChange": 0,
-          "name": "DeepSeek Harness",
-          "score": 53,
+          "rankChange": 3,
+          "name": "OpenCV",
+          "score": 54,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 289372,
-            "npmDownloads": 227,
+            "githubStars": 91810,
+            "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": null
+            "soQuestions": 72621
           }
         },
         {
           "rank": 3,
-          "rankChange": 0,
-          "name": "Vercel AI SDK",
-          "score": 52,
+          "rankChange": -1,
+          "name": "DeepSeek Harness",
+          "score": 53,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 28302,
-            "npmDownloads": 42498252,
+            "githubStars": 290027,
+            "npmDownloads": 232,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -3114,32 +3114,32 @@
         },
         {
           "rank": 4,
-          "rankChange": 0,
-          "name": "Transformers",
-          "score": 49,
-          "confidence": "high",
+          "rankChange": -1,
+          "name": "Vercel AI SDK",
+          "score": 52,
+          "confidence": "medium",
           "metrics": {
-            "githubStars": 169446,
-            "npmDownloads": null,
-            "pypiDownloads": 25917715,
+            "githubStars": 28331,
+            "npmDownloads": 43244598,
+            "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 3357
+            "soQuestions": null
           }
         },
         {
           "rank": 5,
-          "rankChange": 0,
-          "name": "OpenCV",
-          "score": 42,
+          "rankChange": -1,
+          "name": "Transformers",
+          "score": 50,
           "confidence": "high",
           "metrics": {
-            "githubStars": 91787,
+            "githubStars": 169520,
             "npmDownloads": null,
-            "pypiDownloads": 7521690,
+            "pypiDownloads": 27048389,
             "cargoDownloads": null,
             "dockerPulls": null,
-            "soQuestions": 72621
+            "soQuestions": 3357
           }
         },
         {
@@ -3149,7 +3149,7 @@
           "score": 36,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 194686,
+            "githubStars": 194678,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": 24,
@@ -3164,9 +3164,9 @@
           "score": 35,
           "confidence": "high",
           "metrics": {
-            "githubStars": 64216,
+            "githubStars": 64323,
             "npmDownloads": null,
-            "pypiDownloads": 27088723,
+            "pypiDownloads": 27133919,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 9
@@ -3179,9 +3179,9 @@
           "score": 34,
           "confidence": "high",
           "metrics": {
-            "githubStars": 105814,
+            "githubStars": 105897,
             "npmDownloads": null,
-            "pypiDownloads": 12414895,
+            "pypiDownloads": 12399257,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 23811
@@ -3189,47 +3189,47 @@
         },
         {
           "rank": 9,
-          "rankChange": 0,
+          "rankChange": 2,
+          "name": "Polars",
+          "score": 32,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 40650,
+            "npmDownloads": null,
+            "pypiDownloads": 19064926,
+            "cargoDownloads": 4201322,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 10,
+          "rankChange": -1,
           "name": "Ollama",
           "score": 28,
           "confidence": "high",
           "metrics": {
-            "githubStars": 188666,
+            "githubStars": 188838,
             "npmDownloads": null,
-            "pypiDownloads": 2572113,
+            "pypiDownloads": 2582116,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 258
           }
         },
         {
-          "rank": 10,
-          "rankChange": 0,
+          "rank": 11,
+          "rankChange": -1,
           "name": "LangChain",
           "score": 24,
           "confidence": "high",
           "metrics": {
-            "githubStars": 150213,
-            "npmDownloads": 3617657,
-            "pypiDownloads": 36643394,
+            "githubStars": 150288,
+            "npmDownloads": 3779660,
+            "pypiDownloads": 36117595,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 1972
-          }
-        },
-        {
-          "rank": 11,
-          "rankChange": 0,
-          "name": "Polars",
-          "score": 24,
-          "confidence": "high",
-          "metrics": {
-            "githubStars": 40608,
-            "npmDownloads": null,
-            "pypiDownloads": 19083523,
-            "cargoDownloads": 4176891,
-            "dockerPulls": null,
-            "soQuestions": 60
           }
         },
         {
@@ -3239,7 +3239,7 @@
           "score": 17,
           "confidence": "low",
           "metrics": {
-            "githubStars": 49586,
+            "githubStars": 49987,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3254,7 +3254,7 @@
           "score": 15,
           "confidence": "low",
           "metrics": {
-            "githubStars": 43875,
+            "githubStars": 44751,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3269,9 +3269,9 @@
           "score": 15,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 80574,
+            "githubStars": 80637,
             "npmDownloads": null,
-            "pypiDownloads": 178737,
+            "pypiDownloads": 168943,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3284,9 +3284,9 @@
           "score": 14,
           "confidence": "high",
           "metrics": {
-            "githubStars": 97929,
+            "githubStars": 98035,
             "npmDownloads": null,
-            "pypiDownloads": 757461,
+            "pypiDownloads": 751960,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 30
@@ -3296,10 +3296,10 @@
           "rank": 16,
           "rankChange": 0,
           "name": "CopilotKit",
-          "score": 14,
+          "score": 13,
           "confidence": "low",
           "metrics": {
-            "githubStars": 39069,
+            "githubStars": 39091,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3314,9 +3314,9 @@
           "score": 11,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 60768,
+            "githubStars": 60793,
             "npmDownloads": null,
-            "pypiDownloads": 26309,
+            "pypiDownloads": 24381,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3329,7 +3329,7 @@
           "score": 11,
           "confidence": "low",
           "metrics": {
-            "githubStars": 31341,
+            "githubStars": 31485,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3374,9 +3374,9 @@
           "score": 10,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 53087,
-            "npmDownloads": 164192,
-            "pypiDownloads": 391409,
+            "githubStars": 53107,
+            "npmDownloads": 164997,
+            "pypiDownloads": 388947,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3389,9 +3389,9 @@
           "score": 10,
           "confidence": "high",
           "metrics": {
-            "githubStars": 45632,
-            "npmDownloads": 4555907,
-            "pypiDownloads": 13341979,
+            "githubStars": 45708,
+            "npmDownloads": 4820288,
+            "pypiDownloads": 13320744,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 142
@@ -3404,9 +3404,9 @@
           "score": 9,
           "confidence": "high",
           "metrics": {
-            "githubStars": 61396,
+            "githubStars": 61433,
             "npmDownloads": null,
-            "pypiDownloads": 562860,
+            "pypiDownloads": 561334,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 38
@@ -3419,11 +3419,11 @@
           "score": 9,
           "confidence": "high",
           "metrics": {
-            "githubStars": 35810,
+            "githubStars": 35855,
             "npmDownloads": null,
-            "pypiDownloads": 4164904,
+            "pypiDownloads": 4126715,
             "cargoDownloads": null,
-            "dockerPulls": 61902759,
+            "dockerPulls": 62274526,
             "soQuestions": 60
           }
         },
@@ -3434,7 +3434,7 @@
           "score": 8,
           "confidence": "low",
           "metrics": {
-            "githubStars": 22093,
+            "githubStars": 22101,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3449,9 +3449,9 @@
           "score": 8,
           "confidence": "high",
           "metrics": {
-            "githubStars": 36704,
+            "githubStars": 36708,
             "npmDownloads": null,
-            "pypiDownloads": 2761043,
+            "pypiDownloads": 2765875,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 785
@@ -3464,7 +3464,7 @@
           "score": 8,
           "confidence": "low",
           "metrics": {
-            "githubStars": 24492,
+            "githubStars": 24505,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3479,7 +3479,7 @@
           "score": 8,
           "confidence": "low",
           "metrics": {
-            "githubStars": 22196,
+            "githubStars": 22407,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3494,7 +3494,7 @@
           "score": 6,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 34607,
+            "githubStars": 34627,
             "npmDownloads": 40,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3509,9 +3509,9 @@
           "score": 6,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 36084,
+            "githubStars": 36130,
             "npmDownloads": null,
-            "pypiDownloads": 89837,
+            "pypiDownloads": 86082,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3539,7 +3539,7 @@
           "score": 5,
           "confidence": "low",
           "metrics": {
-            "githubStars": 13626,
+            "githubStars": 13625,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3554,7 +3554,7 @@
           "score": 5,
           "confidence": "low",
           "metrics": {
-            "githubStars": 14933,
+            "githubStars": 14936,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3569,7 +3569,7 @@
           "score": 5,
           "confidence": "low",
           "metrics": {
-            "githubStars": 13799,
+            "githubStars": 13804,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3584,7 +3584,7 @@
           "score": 5,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 26472,
+            "githubStars": 27362,
             "npmDownloads": null,
             "pypiDownloads": 23,
             "cargoDownloads": null,
@@ -3599,7 +3599,7 @@
           "score": 4,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 17611,
+            "githubStars": 17657,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3624,7 +3624,22 @@
         },
         {
           "rank": 38,
-          "rankChange": 0,
+          "rankChange": 12,
+          "name": "Omnigent",
+          "score": 4,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 11644,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 39,
+          "rankChange": -1,
           "name": "GigaToken",
           "score": 4,
           "confidence": "low",
@@ -3638,28 +3653,13 @@
           }
         },
         {
-          "rank": 39,
-          "rankChange": 0,
+          "rank": 40,
+          "rankChange": -1,
           "name": "kimi-k3-in-c",
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 12858,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 40,
-          "rankChange": 0,
-          "name": "Edge0",
-          "score": 4,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 11059,
+            "githubStars": 12892,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3674,7 +3674,7 @@
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 11629,
+            "githubStars": 11720,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3689,9 +3689,9 @@
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 13944,
+            "githubStars": 13948,
             "npmDownloads": null,
-            "pypiDownloads": 6138,
+            "pypiDownloads": 7822,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3704,7 +3704,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 8144,
+            "githubStars": 8149,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3719,9 +3719,9 @@
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 16258,
+            "githubStars": 16262,
             "npmDownloads": null,
-            "pypiDownloads": 10,
+            "pypiDownloads": 9,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3734,7 +3734,7 @@
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 7344,
+            "githubStars": 7347,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3749,8 +3749,8 @@
           "score": 3,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 16131,
-            "npmDownloads": 1068,
+            "githubStars": 16166,
+            "npmDownloads": 1212,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -3759,12 +3759,12 @@
         },
         {
           "rank": 47,
-          "rankChange": 0,
-          "name": "ZCode",
+          "rankChange": -7,
+          "name": "Edge0",
           "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 8999,
+            "githubStars": 9752,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3774,27 +3774,12 @@
         },
         {
           "rank": 48,
-          "rankChange": 1,
-          "name": "Gemini",
-          "score": 2,
-          "confidence": "high",
-          "metrics": {
-            "githubStars": 2332,
-            "npmDownloads": null,
-            "pypiDownloads": 1586462,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": 0
-          }
-        },
-        {
-          "rank": 49,
-          "rankChange": 1,
-          "name": "AutoAgent",
-          "score": 2,
+          "rankChange": -1,
+          "name": "ZCode",
+          "score": 3,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4573,
+            "githubStars": 9020,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3803,15 +3788,30 @@
           }
         },
         {
-          "rank": 50,
-          "rankChange": 1,
-          "name": "Omnigent",
+          "rank": 49,
+          "rankChange": -1,
+          "name": "Gemini",
           "score": 2,
-          "confidence": "medium",
+          "confidence": "high",
           "metrics": {
-            "githubStars": 11619,
+            "githubStars": 2332,
             "npmDownloads": null,
-            "pypiDownloads": 9085,
+            "pypiDownloads": 1585478,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": 0
+          }
+        },
+        {
+          "rank": 50,
+          "rankChange": -1,
+          "name": "AutoAgent",
+          "score": 2,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 4574,
+            "npmDownloads": null,
+            "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3819,12 +3819,12 @@
         },
         {
           "rank": 51,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "Eve",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 6147,
+            "githubStars": 6183,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3834,12 +3834,12 @@
         },
         {
           "rank": 52,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "esp32-ai",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4722,
+            "githubStars": 4728,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3849,12 +3849,12 @@
         },
         {
           "rank": 53,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "FrontierAgent",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 5453,
+            "githubStars": 5457,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3864,12 +3864,12 @@
         },
         {
           "rank": 54,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "SemIf",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4988,
+            "githubStars": 4993,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3879,14 +3879,14 @@
         },
         {
           "rank": 55,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "Kev",
           "score": 2,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 10176,
+            "githubStars": 10196,
             "npmDownloads": null,
-            "pypiDownloads": 45,
+            "pypiDownloads": 33,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3894,14 +3894,14 @@
         },
         {
           "rank": 56,
-          "rankChange": -8,
+          "rankChange": 0,
           "name": "TabPFN",
           "score": 2,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 8561,
+            "githubStars": 8570,
             "npmDownloads": null,
-            "pypiDownloads": 74948,
+            "pypiDownloads": 76465,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -3909,12 +3909,12 @@
         },
         {
           "rank": 57,
-          "rankChange": 1,
+          "rankChange": 0,
           "name": "Genkit",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": 6653,
+            "githubStars": 6664,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3924,7 +3924,37 @@
         },
         {
           "rank": 58,
-          "rankChange": 1,
+          "rankChange": 24,
+          "name": "llm.asm",
+          "score": 2,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 4709,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 59,
+          "rankChange": 24,
+          "name": "opengame",
+          "score": 2,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 4791,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 60,
+          "rankChange": -2,
           "name": "Claude-peers-mcp",
           "score": 1,
           "confidence": "low",
@@ -3938,13 +3968,13 @@
           }
         },
         {
-          "rank": 59,
-          "rankChange": 1,
+          "rank": 61,
+          "rankChange": -2,
           "name": "Open Agent SDK TypeScript",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2745,
+            "githubStars": 2744,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3953,13 +3983,13 @@
           }
         },
         {
-          "rank": 60,
-          "rankChange": 1,
+          "rank": 62,
+          "rankChange": -2,
           "name": "Open Multi-Agent",
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 7088,
+            "githubStars": 7095,
             "npmDownloads": 0,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3968,28 +3998,28 @@
           }
         },
         {
-          "rank": 61,
-          "rankChange": 1,
+          "rank": 63,
+          "rankChange": -2,
           "name": "MLX",
           "score": 1,
           "confidence": "medium",
           "metrics": {
             "githubStars": null,
             "npmDownloads": null,
-            "pypiDownloads": 428418,
+            "pypiDownloads": 433136,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": 9
           }
         },
         {
-          "rank": 62,
-          "rankChange": 1,
+          "rank": 64,
+          "rankChange": -2,
           "name": "TileKernels",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2104,
+            "githubStars": 2107,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -3998,8 +4028,8 @@
           }
         },
         {
-          "rank": 63,
-          "rankChange": 1,
+          "rank": 65,
+          "rankChange": -2,
           "name": "GitHub Copilot",
           "score": 1,
           "confidence": "low",
@@ -4013,13 +4043,13 @@
           }
         },
         {
-          "rank": 64,
-          "rankChange": 1,
+          "rank": 66,
+          "rankChange": -2,
           "name": "Mirage",
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 3950,
+            "githubStars": 3961,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -4028,8 +4058,8 @@
           }
         },
         {
-          "rank": 65,
-          "rankChange": 1,
+          "rank": 67,
+          "rankChange": -2,
           "name": "Forge",
           "score": 1,
           "confidence": "low",
@@ -4043,8 +4073,8 @@
           }
         },
         {
-          "rank": 66,
-          "rankChange": 1,
+          "rank": 68,
+          "rankChange": -2,
           "name": "Grok",
           "score": 1,
           "confidence": "low",
@@ -4058,43 +4088,13 @@
           }
         },
         {
-          "rank": 67,
-          "rankChange": 1,
+          "rank": 69,
+          "rankChange": -2,
           "name": "AgentENV",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 3803,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 68,
-          "rankChange": 1,
-          "name": "waste",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 2597,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 69,
-          "rankChange": 1,
-          "name": "h3.c",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 3104,
+            "githubStars": 3809,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -4104,7 +4104,37 @@
         },
         {
           "rank": 70,
-          "rankChange": 1,
+          "rankChange": -2,
+          "name": "waste",
+          "score": 1,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 2600,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 71,
+          "rankChange": -2,
+          "name": "h3.c",
+          "score": 1,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": 3110,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 72,
+          "rankChange": -2,
           "name": "Sprix Sage Router",
           "score": 1,
           "confidence": "low",
@@ -4118,8 +4148,8 @@
           }
         },
         {
-          "rank": 71,
-          "rankChange": 1,
+          "rank": 73,
+          "rankChange": -2,
           "name": "Nimble",
           "score": 1,
           "confidence": "low",
@@ -4133,8 +4163,8 @@
           }
         },
         {
-          "rank": 72,
-          "rankChange": 1,
+          "rank": 74,
+          "rankChange": -2,
           "name": "unreal-agent",
           "score": 1,
           "confidence": "low",
@@ -4148,44 +4178,14 @@
           }
         },
         {
-          "rank": 73,
-          "rankChange": 1,
+          "rank": 75,
+          "rankChange": -2,
           "name": "CLM",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 3219,
+            "githubStars": 3220,
             "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 74,
-          "rankChange": 1,
-          "name": "DeepOpen",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 2870,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 75,
-          "rankChange": 1,
-          "name": "jevgrep",
-          "score": 1,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 3283,
-            "npmDownloads": 38,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -4194,14 +4194,14 @@
         },
         {
           "rank": 76,
-          "rankChange": 1,
-          "name": "Jeff",
+          "rankChange": -2,
+          "name": "DeepOpen",
           "score": 1,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 1610,
+            "githubStars": 2862,
             "npmDownloads": null,
-            "pypiDownloads": 4,
+            "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -4209,13 +4209,13 @@
         },
         {
           "rank": 77,
-          "rankChange": 1,
-          "name": "Manimgx",
+          "rankChange": -2,
+          "name": "jevgrep",
           "score": 1,
-          "confidence": "low",
+          "confidence": "medium",
           "metrics": {
-            "githubStars": 2971,
-            "npmDownloads": null,
+            "githubStars": 3286,
+            "npmDownloads": 27,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -4224,12 +4224,27 @@
         },
         {
           "rank": 78,
-          "rankChange": 1,
-          "name": "Handwired",
+          "rankChange": -2,
+          "name": "Jeff",
+          "score": 1,
+          "confidence": "medium",
+          "metrics": {
+            "githubStars": 1612,
+            "npmDownloads": null,
+            "pypiDownloads": 5,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 79,
+          "rankChange": -2,
+          "name": "Manimgx",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 2177,
+            "githubStars": 2984,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -4238,28 +4253,13 @@
           }
         },
         {
-          "rank": 79,
-          "rankChange": -22,
-          "name": "earshot",
-          "score": 1,
-          "confidence": "medium",
-          "metrics": {
-            "githubStars": 6168,
-            "npmDownloads": null,
-            "pypiDownloads": 2336,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
           "rank": 80,
-          "rankChange": 0,
-          "name": "Hy-Memory",
+          "rankChange": -2,
+          "name": "Handwired",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1951,
+            "githubStars": 2179,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -4269,14 +4269,14 @@
         },
         {
           "rank": 81,
-          "rankChange": 0,
-          "name": "sand3d",
+          "rankChange": -2,
+          "name": "earshot",
           "score": 1,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 2428,
+            "githubStars": 6282,
             "npmDownloads": null,
-            "pypiDownloads": 910,
+            "pypiDownloads": 2294,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -4284,12 +4284,12 @@
         },
         {
           "rank": 82,
-          "rankChange": 0,
-          "name": "llm.asm",
+          "rankChange": -2,
+          "name": "Hy-Memory",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 4292,
+            "githubStars": 2060,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -4299,14 +4299,14 @@
         },
         {
           "rank": 83,
-          "rankChange": 0,
-          "name": "opengame",
+          "rankChange": -2,
+          "name": "sand3d",
           "score": 1,
-          "confidence": "low",
+          "confidence": "medium",
           "metrics": {
-            "githubStars": 4220,
+            "githubStars": 2454,
             "npmDownloads": null,
-            "pypiDownloads": null,
+            "pypiDownloads": 792,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -4799,7 +4799,7 @@
           "score": 0,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1314,
+            "githubStars": 1316,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -5084,7 +5084,7 @@
           "score": 0,
           "confidence": "low",
           "metrics": {
-            "githubStars": 668,
+            "githubStars": 671,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -5536,7 +5536,7 @@
           "metrics": {
             "githubStars": null,
             "npmDownloads": null,
-            "pypiDownloads": 36219,
+            "pypiDownloads": 35936,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -5561,7 +5561,7 @@
     },
     "database": {
       "label": "데이터베이스",
-      "updatedAt": "2026-12-01T05:20:04.717Z",
+      "updatedAt": "2026-12-02T12:47:52.376Z",
       "rankings": [
         {
           "rank": 1,
@@ -5570,8 +5570,8 @@
           "score": 100,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 115688,
-            "npmDownloads": 62564676,
+            "githubStars": 115759,
+            "npmDownloads": 62985956,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -5585,11 +5585,11 @@
           "score": 79,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 77835,
+            "githubStars": 77915,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 11815606223,
+            "dockerPulls": 11830799087,
             "soQuestions": null
           }
         },
@@ -5600,9 +5600,9 @@
           "score": 67,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 43532,
+            "githubStars": 43620,
             "npmDownloads": null,
-            "pypiDownloads": 26999032,
+            "pypiDownloads": 28042983,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -5615,11 +5615,11 @@
           "score": 57,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 23020,
+            "githubStars": 23036,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 12848818372,
+            "dockerPulls": 12891607040,
             "soQuestions": null
           }
         },
@@ -5627,11 +5627,11 @@
           "rank": 5,
           "rankChange": 0,
           "name": "DrizzleORM",
-          "score": 51,
+          "score": 52,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 36466,
-            "npmDownloads": 45314410,
+            "githubStars": 36507,
+            "npmDownloads": 46763485,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -5642,10 +5642,10 @@
           "rank": 6,
           "rankChange": 0,
           "name": "KiviDB",
-          "score": 47,
+          "score": 48,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 1718,
+            "githubStars": 1759,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": 31,
@@ -5660,8 +5660,8 @@
           "score": 40,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 47813,
-            "npmDownloads": 23818925,
+            "githubStars": 47817,
+            "npmDownloads": 24140153,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -5675,11 +5675,11 @@
           "score": 36,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 78880,
+            "githubStars": 78923,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 28429252,
+            "dockerPulls": 28472199,
             "soQuestions": null
           }
         },
@@ -5687,14 +5687,14 @@
           "rank": 9,
           "rankChange": 0,
           "name": "MongoDB",
-          "score": 32,
+          "score": 31,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 28765,
+            "githubStars": 28794,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 4951981712,
+            "dockerPulls": 4954746680,
             "soQuestions": null
           }
         },
@@ -5705,11 +5705,11 @@
           "score": 25,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 12540,
+            "githubStars": 12539,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 5312140728,
+            "dockerPulls": 5317687873,
             "soQuestions": null
           }
         },
@@ -5720,11 +5720,11 @@
           "score": 25,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 51267,
+            "githubStars": 51304,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 373052877,
+            "dockerPulls": 375216472,
             "soQuestions": null
           }
         },
@@ -5735,11 +5735,11 @@
           "score": 25,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 52687,
+            "githubStars": 52693,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 139755964,
+            "dockerPulls": 139756304,
             "soQuestions": null
           }
         },
@@ -5750,11 +5750,11 @@
           "score": 23,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 46771,
+            "githubStars": 46793,
             "npmDownloads": null,
-            "pypiDownloads": 750713,
+            "pypiDownloads": 745104,
             "cargoDownloads": null,
-            "dockerPulls": 80834780,
+            "dockerPulls": 80877586,
             "soQuestions": null
           }
         },
@@ -5765,11 +5765,11 @@
           "score": 15,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 31967,
+            "githubStars": 31984,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 130637,
+            "dockerPulls": 131303,
             "soQuestions": null
           }
         },
@@ -5780,41 +5780,41 @@
           "score": 10,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 16973,
+            "githubStars": 16980,
             "npmDownloads": null,
-            "pypiDownloads": 1217484,
+            "pypiDownloads": 1152085,
             "cargoDownloads": null,
-            "dockerPulls": 35535259,
+            "dockerPulls": 35585195,
             "soQuestions": null
           }
         },
         {
           "rank": 16,
-          "rankChange": 0,
-          "name": "Neo4j",
+          "rankChange": 1,
+          "name": "Turso",
           "score": 9,
-          "confidence": "medium",
+          "confidence": "low",
           "metrics": {
-            "githubStars": 17515,
-            "npmDownloads": null,
+            "githubStars": null,
+            "npmDownloads": 5374642,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 334825328,
+            "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
           "rank": 17,
-          "rankChange": 0,
-          "name": "Turso",
-          "score": 8,
-          "confidence": "low",
+          "rankChange": -1,
+          "name": "Neo4j",
+          "score": 9,
+          "confidence": "medium",
           "metrics": {
-            "githubStars": null,
-            "npmDownloads": 5248689,
+            "githubStars": 17530,
+            "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": null,
+            "dockerPulls": 335150697,
             "soQuestions": null
           }
         },
@@ -5825,24 +5825,24 @@
           "score": 6,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 10173,
+            "githubStars": 10176,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 278740952,
+            "dockerPulls": 278936795,
             "soQuestions": null
           }
         },
         {
           "rank": 19,
-          "rankChange": 0,
-          "name": "Pinecone",
+          "rankChange": 1,
+          "name": "Reylo",
           "score": 2,
           "confidence": "low",
           "metrics": {
-            "githubStars": null,
+            "githubStars": 1825,
             "npmDownloads": null,
-            "pypiDownloads": 407131,
+            "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -5850,12 +5850,12 @@
         },
         {
           "rank": 20,
-          "rankChange": 0,
-          "name": "Reylo",
-          "score": 2,
+          "rankChange": 1,
+          "name": "pgmicro",
+          "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1810,
+            "githubStars": 1206,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -5865,14 +5865,14 @@
         },
         {
           "rank": 21,
-          "rankChange": 0,
-          "name": "pgmicro",
+          "rankChange": -2,
+          "name": "Pinecone",
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1206,
+            "githubStars": null,
             "npmDownloads": null,
-            "pypiDownloads": null,
+            "pypiDownloads": 387730,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -5957,17 +5957,17 @@
     },
     "testing": {
       "label": "테스팅",
-      "updatedAt": "2026-12-01T05:20:10.273Z",
+      "updatedAt": "2026-12-02T12:47:57.933Z",
       "rankings": [
         {
           "rank": 1,
           "rankChange": 0,
           "name": "Playwright",
-          "score": 97,
+          "score": 98,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 101449,
-            "npmDownloads": 167335365,
+            "githubStars": 101585,
+            "npmDownloads": 171867968,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -5981,9 +5981,9 @@
           "score": 72,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 47276,
+            "githubStars": 47297,
             "npmDownloads": null,
-            "pypiDownloads": 708875,
+            "pypiDownloads": 733113,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
@@ -5996,23 +5996,23 @@
           "score": 64,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 32450,
+            "githubStars": 32459,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
-            "dockerPulls": 36577284,
+            "dockerPulls": 36703701,
             "soQuestions": null
           }
         },
         {
           "rank": 4,
-          "rankChange": 0,
-          "name": "Storybook",
-          "score": 57,
+          "rankChange": 1,
+          "name": "Vitest",
+          "score": 56,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 91812,
-            "npmDownloads": 31995363,
+            "githubStars": 17598,
+            "npmDownloads": 181560379,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6021,13 +6021,13 @@
         },
         {
           "rank": 5,
-          "rankChange": 0,
-          "name": "Vitest",
+          "rankChange": -1,
+          "name": "Storybook",
           "score": 56,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 17566,
-            "npmDownloads": 177693886,
+            "githubStars": 91848,
+            "npmDownloads": 33015960,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6041,10 +6041,10 @@
           "score": 48,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 1574,
+            "githubStars": 1629,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 2763,
+            "cargoDownloads": 3563,
             "dockerPulls": null,
             "soQuestions": null
           }
@@ -6056,8 +6056,8 @@
           "score": 39,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 45479,
-            "npmDownloads": 57422977,
+            "githubStars": 45482,
+            "npmDownloads": 58131887,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6068,11 +6068,11 @@
           "rank": 8,
           "rankChange": 0,
           "name": "Testing Library",
-          "score": 34,
+          "score": 35,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 19689,
-            "npmDownloads": 92551591,
+            "githubStars": 19697,
+            "npmDownloads": 95403026,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6086,8 +6086,8 @@
           "score": 29,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 51057,
-            "npmDownloads": 6938056,
+            "githubStars": 51067,
+            "npmDownloads": 7112464,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6101,8 +6101,8 @@
           "score": 18,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 18372,
-            "npmDownloads": 33166704,
+            "githubStars": 18371,
+            "npmDownloads": 34064601,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6113,7 +6113,7 @@
     },
     "language": {
       "label": "프로그래밍 언어",
-      "updatedAt": "2026-12-01T05:20:28.349Z",
+      "updatedAt": "2026-12-02T12:48:15.729Z",
       "rankings": [
         {
           "rank": 1,
@@ -6122,7 +6122,7 @@
           "score": 100,
           "confidence": "low",
           "metrics": {
-            "githubStars": 140002,
+            "githubStars": 140067,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6140,7 +6140,7 @@
             "githubStars": null,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 76157573,
+            "cargoDownloads": 77247894,
             "dockerPulls": null,
             "soQuestions": null
           }
@@ -6152,7 +6152,7 @@
           "score": 88,
           "confidence": "low",
           "metrics": {
-            "githubStars": 122696,
+            "githubStars": 122835,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6167,7 +6167,7 @@
           "score": 56,
           "confidence": "low",
           "metrics": {
-            "githubStars": 78488,
+            "githubStars": 78548,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6182,7 +6182,7 @@
           "score": 50,
           "confidence": "low",
           "metrics": {
-            "githubStars": 70645,
+            "githubStars": 70654,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6197,8 +6197,8 @@
           "score": 49,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 6696,
-            "npmDownloads": 10989,
+            "githubStars": 6697,
+            "npmDownloads": 14219,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6212,7 +6212,7 @@
           "score": 38,
           "confidence": "low",
           "metrics": {
-            "githubStars": 53741,
+            "githubStars": 53745,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6227,7 +6227,7 @@
           "score": 31,
           "confidence": "low",
           "metrics": {
-            "githubStars": 43483,
+            "githubStars": 43522,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6242,7 +6242,7 @@
           "score": 19,
           "confidence": "low",
           "metrics": {
-            "githubStars": 26802,
+            "githubStars": 26825,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6254,11 +6254,11 @@
           "rank": 10,
           "rankChange": 0,
           "name": "is-kit",
-          "score": 15,
+          "score": 11,
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 1631,
+            "npmDownloads": 1616,
             "pypiDownloads": null,
             "cargoDownloads": null,
             "dockerPulls": null,
@@ -6272,7 +6272,7 @@
           "score": 10,
           "confidence": "low",
           "metrics": {
-            "githubStars": 14543,
+            "githubStars": 14547,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6302,7 +6302,7 @@
           "score": 9,
           "confidence": "low",
           "metrics": {
-            "githubStars": 12306,
+            "githubStars": 12308,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6317,7 +6317,7 @@
           "score": 9,
           "confidence": "low",
           "metrics": {
-            "githubStars": 12167,
+            "githubStars": 12922,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6327,27 +6327,27 @@
         },
         {
           "rank": 15,
-          "rankChange": 2,
+          "rankChange": 0,
           "name": "rust-anything",
           "score": 5,
           "confidence": "medium",
           "metrics": {
-            "githubStars": 12167,
+            "githubStars": 12922,
             "npmDownloads": null,
             "pypiDownloads": null,
-            "cargoDownloads": 6618,
+            "cargoDownloads": 7102,
             "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
           "rank": 16,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Zero",
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 5472,
+            "githubStars": 5474,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6357,12 +6357,12 @@
         },
         {
           "rank": 17,
-          "rankChange": -1,
+          "rankChange": 0,
           "name": "Zerolang",
           "score": 4,
           "confidence": "low",
           "metrics": {
-            "githubStars": 5472,
+            "githubStars": 5474,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6392,7 +6392,7 @@
           "score": 1,
           "confidence": "low",
           "metrics": {
-            "githubStars": 1704,
+            "githubStars": 1705,
             "npmDownloads": null,
             "pypiDownloads": null,
             "cargoDownloads": null,
@@ -6402,22 +6402,7 @@
         },
         {
           "rank": 20,
-          "rankChange": null,
-          "name": "Luau Windows Runtime",
-          "score": 1,
-          "confidence": "low",
-          "metrics": {
-            "githubStars": 935,
-            "npmDownloads": null,
-            "pypiDownloads": null,
-            "cargoDownloads": null,
-            "dockerPulls": null,
-            "soQuestions": null
-          }
-        },
-        {
-          "rank": 21,
-          "rankChange": -1,
+          "rankChange": 1,
           "name": "jnigen",
           "score": 0,
           "confidence": "low",
@@ -6431,8 +6416,8 @@
           }
         },
         {
-          "rank": 22,
-          "rankChange": -1,
+          "rank": 21,
+          "rankChange": 1,
           "name": "Janet",
           "score": 0,
           "confidence": "low",
@@ -6446,8 +6431,8 @@
           }
         },
         {
-          "rank": 23,
-          "rankChange": -1,
+          "rank": 22,
+          "rankChange": 1,
           "name": "TypeScript 7",
           "score": 0,
           "confidence": "low",
@@ -6461,8 +6446,8 @@
           }
         },
         {
-          "rank": 24,
-          "rankChange": -1,
+          "rank": 23,
+          "rankChange": 1,
           "name": "Mojo",
           "score": 0,
           "confidence": "low",
@@ -6476,8 +6461,8 @@
           }
         },
         {
-          "rank": 25,
-          "rankChange": -1,
+          "rank": 24,
+          "rankChange": 1,
           "name": "Go 1.27",
           "score": 0,
           "confidence": "low",
@@ -6491,8 +6476,8 @@
           }
         },
         {
-          "rank": 26,
-          "rankChange": -1,
+          "rank": 25,
+          "rankChange": 1,
           "name": "Lean",
           "score": 0,
           "confidence": "low",
@@ -6506,8 +6491,8 @@
           }
         },
         {
-          "rank": 27,
-          "rankChange": -1,
+          "rank": 26,
+          "rankChange": 1,
           "name": "Nvidia Native GPU for Rust",
           "score": 0,
           "confidence": "low",
@@ -6521,8 +6506,8 @@
           }
         },
         {
-          "rank": 28,
-          "rankChange": -1,
+          "rank": 27,
+          "rankChange": 1,
           "name": "Bend",
           "score": 0,
           "confidence": "low",
@@ -6536,23 +6521,23 @@
           }
         },
         {
-          "rank": 29,
-          "rankChange": -1,
+          "rank": 28,
+          "rankChange": 1,
           "name": "Frozendict",
           "score": 0,
           "confidence": "low",
           "metrics": {
             "githubStars": null,
-            "npmDownloads": 16,
-            "pypiDownloads": 3386246,
+            "npmDownloads": 22,
+            "pypiDownloads": 3391398,
             "cargoDownloads": null,
             "dockerPulls": null,
             "soQuestions": null
           }
         },
         {
-          "rank": 30,
-          "rankChange": -1,
+          "rank": 29,
+          "rankChange": 1,
           "name": "shared_map",
           "score": 0,
           "confidence": "low",
@@ -6566,8 +6551,8 @@
           }
         },
         {
-          "rank": 31,
-          "rankChange": -1,
+          "rank": 30,
+          "rankChange": 1,
           "name": "CalcKernel",
           "score": 0,
           "confidence": "low",
@@ -6581,8 +6566,8 @@
           }
         },
         {
-          "rank": 32,
-          "rankChange": -1,
+          "rank": 31,
+          "rankChange": 1,
           "name": "VB6 IDE (Browser-native)",
           "score": 0,
           "confidence": "low",
@@ -6596,8 +6581,8 @@
           }
         },
         {
-          "rank": 33,
-          "rankChange": -1,
+          "rank": 32,
+          "rankChange": 1,
           "name": "Rubix-lang",
           "score": 0,
           "confidence": "low",
@@ -6611,8 +6596,8 @@
           }
         },
         {
-          "rank": 34,
-          "rankChange": -1,
+          "rank": 33,
+          "rankChange": 1,
           "name": "PHP",
           "score": 0,
           "confidence": "low",
@@ -6626,8 +6611,8 @@
           }
         },
         {
-          "rank": 35,
-          "rankChange": -1,
+          "rank": 34,
+          "rankChange": 1,
           "name": "Ruby",
           "score": 0,
           "confidence": "low",
@@ -6641,8 +6626,8 @@
           }
         },
         {
-          "rank": 36,
-          "rankChange": -1,
+          "rank": 35,
+          "rankChange": 1,
           "name": "C",
           "score": 0,
           "confidence": "low",
@@ -6656,8 +6641,8 @@
           }
         },
         {
-          "rank": 37,
-          "rankChange": -1,
+          "rank": 36,
+          "rankChange": 1,
           "name": "JavaScript",
           "score": 0,
           "confidence": "low",
@@ -6671,8 +6656,8 @@
           }
         },
         {
-          "rank": 38,
-          "rankChange": -1,
+          "rank": 37,
+          "rankChange": 1,
           "name": "Goose",
           "score": 0,
           "confidence": "low",
@@ -6686,8 +6671,8 @@
           }
         },
         {
-          "rank": 39,
-          "rankChange": -1,
+          "rank": 38,
+          "rankChange": 1,
           "name": "HEXAW",
           "score": 0,
           "confidence": "low",
@@ -6701,8 +6686,8 @@
           }
         },
         {
-          "rank": 40,
-          "rankChange": -1,
+          "rank": 39,
+          "rankChange": 1,
           "name": "Necoz",
           "score": 0,
           "confidence": "low",
@@ -6716,8 +6701,8 @@
           }
         },
         {
-          "rank": 41,
-          "rankChange": -1,
+          "rank": 40,
+          "rankChange": 1,
           "name": "type-tune",
           "score": 0,
           "confidence": "low",
@@ -6731,9 +6716,39 @@
           }
         },
         {
-          "rank": 42,
-          "rankChange": -1,
+          "rank": 41,
+          "rankChange": 1,
           "name": "C# 15",
+          "score": 0,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": null,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 42,
+          "rankChange": -22,
+          "name": "Luau Windows Runtime",
+          "score": 0,
+          "confidence": "low",
+          "metrics": {
+            "githubStars": null,
+            "npmDownloads": null,
+            "pypiDownloads": null,
+            "cargoDownloads": null,
+            "dockerPulls": null,
+            "soQuestions": null
+          }
+        },
+        {
+          "rank": 43,
+          "rankChange": null,
+          "name": "Ty",
           "score": 0,
           "confidence": "low",
           "metrics": {
