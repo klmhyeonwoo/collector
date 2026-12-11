@@ -273,6 +273,10 @@
         "name": "DirectDraw Compatibility Wrapper",
         "github": "raven8546/directdraw-compatibility-wrapper",
         "so": "directdraw"
+      },
+      {
+        "name": "walzer",
+        "github": "DominikScholz/walzer"
       }
     ]
   },
@@ -519,6 +523,14 @@
         "name": "BullMQ",
         "npm": "bullmq",
         "so": "bullmq"
+      },
+      {
+        "name": "zword",
+        "github": "sai2fast/zword"
+      },
+      {
+        "name": "fastsh",
+        "github": "QwinkleTee/fastsh"
       }
     ]
   },
@@ -1687,6 +1699,24 @@
       {
         "name": "opengame",
         "github": "nexu-io/opengame"
+      },
+      {
+        "name": "covex-neuron",
+        "github": "Covex-Code/covex-neuron"
+      },
+      {
+        "name": "MFlashKV",
+        "github": "MiniMax-AI/MFlashKV"
+      },
+      {
+        "name": "fast-dpdfnet",
+        "github": "suyash-singh101/fast-dpdfnet",
+        "pypi": "fast-dpdfnet"
+      },
+      {
+        "name": "theta",
+        "github": "weightspacelabs/theta",
+        "pypi": "weightspace-theta"
       }
     ]
   },
